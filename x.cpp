@@ -16,7 +16,8 @@ void solve()
     {
         cin>>v[i];
     }
-
+	
+    cout<<n<<"\n";
     return;
 }
 
