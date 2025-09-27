@@ -16,8 +16,10 @@ void solve()
     {
         cin>>v[i];
     }
+
+    sort(v.begin(), v.end());
 	
-    cout<<n<<"\n";
+    cout<<v[0]<<"\n";
     return;
 }
 
